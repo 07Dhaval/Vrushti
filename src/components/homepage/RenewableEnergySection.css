@@ -1,0 +1,165 @@
+.renewable-section {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+.renewable-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.renewable-image {
+  position: relative;
+}
+
+.renewable-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.project-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: #1e5f37;
+  color: white;
+  padding: 25px 30px;
+  border-radius: 4px;
+}
+
+.project-badge h2 {
+  font-size: 40px;
+  margin-bottom: 5px;
+}
+
+.project-badge p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.section-tag {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2c7a4b;
+  letter-spacing: 1px;
+}
+
+.section-title {
+  font-size: 42px;
+  margin: 15px 0;
+  color: #222;
+  line-height: 1.2;
+}
+
+.section-desc {
+  color: #666;
+  line-height: 1.6;
+  max-width: 480px;
+}
+
+.features {
+  margin-top: 20px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  font-weight: 500;
+  color: #222;
+}
+
+.feature-icon {
+  font-size: 22px;
+  color: #2c7a4b;
+}
+
+.about-btn {
+  margin-top: 25px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: 1px solid #2c7a4b;
+  background: transparent;
+  color: #2c7a4b;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  background: #2c7a4b;
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .renewable-section {
+    padding: 70px 20px;
+  }
+
+  .renewable-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .renewable-content {
+    text-align: center;
+  }
+
+  .section-title {
+    font-size: 36px;
+  }
+
+  .section-desc {
+    margin: auto;
+    max-width: 600px;
+  }
+
+  .features {
+    display: inline-block;
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .renewable-section {
+    padding: 50px 16px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .section-desc {
+    font-size: 14px;
+  }
+
+  .feature-item {
+    font-size: 14px;
+  }
+
+  .project-badge {
+    padding: 16px 18px;
+    bottom: 15px;
+    left: 15px;
+  }
+
+  .project-badge h2 {
+    font-size: 28px;
+  }
+
+  .project-badge p {
+    font-size: 12px;
+  }
+
+  .about-btn {
+    padding: 10px 22px;
+    font-size: 14px;
+  }
+}

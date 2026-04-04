@@ -1,0 +1,156 @@
+.solar-service {
+  padding: 100px 20px;
+  background: #f7f7f7;
+}
+
+.solar-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.solar-left {
+  margin-bottom: 250px;
+}
+
+.solar-left h2 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #222;
+  margin: 15px 0;
+  line-height: 1.2;
+}
+
+.solar-tag {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2c7a4b;
+  letter-spacing: 1px;
+}
+
+.solar-desc {
+  margin-top: 15px;
+  color: #666;
+  line-height: 1.6;
+  max-width: 400px;
+  margin-bottom: 50px;
+}
+
+.quote-button {
+  margin-top: 30px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: 1px solid #1582a0;
+  background: transparent;
+  color: #ffffff;
+  background-color: #1582a0;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.quote-button:hover {
+  background: #1582a0;
+  color: white;
+}
+
+.solar-right {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.solar-card {
+  background: #e9eeec;
+  padding: 30px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.solar-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-icon {
+  font-size: 40px;
+  color: #2c7a4b;
+}
+
+.solar-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.solar-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #222;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .solar-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .solar-left {
+    margin-bottom: 0;
+    text-align: center;
+  }
+
+  .solar-desc {
+    margin: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .solar-service {
+    padding: 60px 16px;
+  }
+
+  .solar-left h2 {
+    font-size: 30px;
+  }
+  .solar-left p {
+    margin-bottom: 30px;
+  }
+
+  .solar-card {
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  .card-icon {
+    font-size: 34px;
+  }
+
+  .solar-card h3 {
+    font-size: 18px;
+  }
+
+  .solar-card p {
+    font-size: 13px;
+  }
+
+  .quote-button {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+}

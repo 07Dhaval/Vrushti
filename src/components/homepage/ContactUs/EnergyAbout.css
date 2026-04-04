@@ -1,0 +1,61 @@
+.energySection {
+  background: #ffffff;
+  padding: 100px 20px;
+}
+
+.energyContainer {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+span.miniTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2c7a4b;
+  letter-spacing: 1px;
+}
+
+.energyText h2 {
+  font-size: 40px;
+  margin: 15px 0;
+  color: #444;
+}
+
+.energyText p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.stats h3 {
+  font-size: 32px;
+  color: #1e5e34;
+}
+
+.energyImage img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .energyContainer {
+    grid-template-columns: 1fr;
+  }
+
+  .energyText h2 {
+    font-size: 28px;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+}

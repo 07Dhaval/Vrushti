@@ -1,0 +1,171 @@
+.testimonials-section {
+  display: flex;
+  gap: 40px;
+  padding: 80px 8%;
+  flex-wrap: wrap;
+  background-color: #ffffff;
+}
+
+.testimonials-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.tag {
+  color: #2a7c65;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.testimonials-left h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 20px 0;
+  line-height: 1.2;
+  color: #444;
+}
+
+.phone-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  color: #444;
+}
+
+.phone-icon {
+  background: #0b7a6e;
+  color: white;
+  padding: 12px;
+  border-radius: 50%;
+}
+
+.phone-box img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.phone-label {
+  font-size: 11px;
+  color: #777;
+}
+
+.phone-number {
+  font-weight: 600;
+}
+
+.testimonials-right {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  background: #e9eeec;
+  border: 1px solid #eee;
+  padding: 25px;
+  flex: 1;
+  min-width: 260px;
+}
+
+.small-title {
+  font-size: 12px;
+  color: #444;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.testimonial-text {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #444;
+}
+
+.testimonial-user img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+.role {
+  font-size: 11px;
+  font-weight: 700;
+  color: #444;
+}
+
+.name {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .testimonials-section {
+    padding: 60px 6%;
+  }
+
+  .testimonials-left h2 {
+    font-size: 32px;
+  }
+
+  .testimonials-right {
+    gap: 16px;
+  }
+
+  .testimonial-card {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonials-section {
+    flex-direction: column;
+    padding: 50px 16px;
+    gap: 30px;
+  }
+
+  .testimonials-left {
+    min-width: 100%;
+  }
+
+  .testimonials-left h2 {
+    font-size: 28px;
+  }
+
+  .phone-box {
+    gap: 10px;
+  }
+
+  .phone-icon {
+    padding: 10px;
+  }
+
+  .phone-box img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .testimonials-right {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .testimonial-card {
+    min-width: 100%;
+    padding: 20px;
+  }
+
+  .testimonial-text {
+    font-size: 13px;
+  }
+}

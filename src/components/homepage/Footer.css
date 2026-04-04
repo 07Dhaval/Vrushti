@@ -1,0 +1,28 @@
+.footer-bottomm {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #444;
+  background-color: #e9eeec;
+  font-weight: 600;
+}
+.brand-link {
+  text-decoration: none;
+  color: inherit;
+  color: #27ae60;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .footer-bottomm {
+    padding: 16px 10px;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .footer-bottomm span {
+    display: inline-block;
+    margin-top: 2px;
+  }
+}

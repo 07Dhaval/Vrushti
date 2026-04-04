@@ -1,0 +1,95 @@
+.solar-slider {
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  padding: 40px 0;
+}
+
+.slider-row {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  margin: -30px 0;
+}
+
+.slider-track {
+  display: inline-flex;
+  gap: 60px;
+  will-change: transform;
+}
+
+.slider-row span {
+  font-size: 70px;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.outline span {
+  color: transparent;
+  -webkit-text-stroke: 1px #4d7b59;
+}
+
+.solid span {
+  color: #2c7a4b;
+}
+
+.scroll-left .slider-track {
+  animation: scrollLeft 50s linear infinite;
+}
+
+.scroll-right .slider-track {
+  animation: scrollRight 50s linear infinite;
+}
+
+@keyframes scrollLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRight {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .solar-slider {
+    padding: 30px 0;
+  }
+
+  .slider-row span {
+    font-size: 46px;
+  }
+
+  .slider-track {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 600px) {
+  .solar-slider {
+    padding: 22px 0;
+  }
+
+  .slider-row {
+    margin: -18px 0;
+  }
+
+  .slider-row span {
+    font-size: 26px;
+    letter-spacing: 1px;
+  }
+
+  .slider-track {
+    gap: 25px;
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,138 @@
+.mission-section {
+  padding: 80px 20px;
+  background: #f7f7f7;
+}
+
+.mission-container {
+  position: relative;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.mission-content {
+  max-width: 650px;
+  margin: auto;
+  z-index: 2;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+span.tag {
+  color: #2e7d32;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.mission-content h2 {
+  font-size: 36px;
+  line-height: 1.4;
+  margin: 20px 0;
+  font-weight: 700;
+  color: #2c2c2c;
+  margin-bottom: 100px;
+}
+
+.mission-content p {
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.quote-btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: 1px solid #2e7d32;
+  background: transparent;
+  color: #2e7d32;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quote-btn:hover {
+  background: #2e7d32;
+  color: #fff;
+}
+
+.image {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.img-top-left {
+  top: 0;
+  left: 0;
+}
+
+.img-top-right {
+  top: 0;
+  right: 0;
+}
+
+.img-bottom-left {
+  bottom: 0;
+  left: 0;
+}
+
+.img-bottom-right {
+  bottom: 0;
+  right: 0;
+}
+
+@media (max-width: 992px) {
+  .mission-section {
+    padding: 70px 20px;
+  }
+
+  .mission-content h2 {
+    font-size: 28px;
+    margin-bottom: 80px;
+  }
+
+  .image {
+    width: 110px;
+    height: 110px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mission-section {
+    padding: 60px 16px;
+  }
+
+  .mission-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .mission-content h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .mission-content p {
+    font-size: 14px;
+  }
+
+  .image {
+    position: static;
+    width: 90%;
+    max-width: 260px;
+    height: auto;
+  }
+
+  .image img {
+    height: auto;
+  }
+}

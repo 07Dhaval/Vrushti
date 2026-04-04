@@ -1,0 +1,149 @@
+.footer-section {
+  padding: 70px 8%;
+  background: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.logo-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.logo-row img {
+  width: 200px;
+}
+
+.logo-line {
+  width: 140px;
+  height: 2px;
+  background: #2c7a4b;
+}
+
+.footer-top h2 {
+  font-size: 24px;
+  line-height: 1.4;
+  color: #444;
+  font-weight: 600;
+  max-width: 650px;
+  margin: 0;
+}
+
+.footer-bottom {
+  margin-left: 400px;
+  display: flex;
+  align-items: flex-start;
+  gap: 100px;
+  flex-wrap: wrap;
+  background-color: #f7f7f7;
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 420px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.icon {
+  font-size: 18px;
+  color: #2c7a4b;
+  margin-top: 3px;
+}
+
+.contact-item p {
+  margin: 0;
+  font-weight: 500;
+  color: #444;
+}
+
+.contact-item small {
+  color: #444;
+  font-size: 16px;
+}
+
+.divider {
+  height: 1px;
+  background: #ffffff;
+  width: 100%;
+}
+
+.footer-right {
+  min-width: 150px;
+}
+
+.footer-right ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-right li {
+  margin-bottom: 15px;
+}
+
+.footer-right a {
+  text-decoration: none;
+  color: #444;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.footer-right a:hover {
+  color: #27ae60;
+}
+
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 50px 6%;
+    gap: 30px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .logo-row img {
+    width: 160px;
+  }
+
+  .footer-top h2 {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .footer-bottom {
+    margin-left: 0;
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .footer-contact {
+    max-width: 100%;
+  }
+
+  .footer-right {
+    min-width: 100%;
+  }
+
+  .footer-right li {
+    margin-bottom: 12px;
+  }
+}

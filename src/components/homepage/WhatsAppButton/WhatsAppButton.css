@@ -1,0 +1,50 @@
+.wa-wrapper {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 75px;
+  height: 75px;
+  z-index: 9999;
+  transition: transform 0.3s ease;
+}
+
+.wa-wrapper:hover {
+  transform: scale(1.1);
+}
+
+.wa-icon {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.3));
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .wa-wrapper {
+    position: fixed;
+    width: 66px;
+    height: 66px;
+
+    right: 25px;
+    bottom: 50px;
+
+    z-index: 99999;
+  }
+
+  .wa-icon {
+    width: 100%;
+    height: 100%;
+  }
+}
